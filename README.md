@@ -3,7 +3,7 @@
 
 **Cybersecurity Student | Software Developer | Product Builder**
 
--</a> Currently building  <a href="https://mustmake.vercel.app"><img src="https://www.mustmake.site/assets/images/favicon.png" width="22" height="22" alt="MUSTMAKE"/>[MUSTMAKE](https://mustmake.vercel.app)
+-</a> Currently building [MUSTMAKE](https://mustmake.vercel.app) <a href="https://mustmake.vercel.app"><img src="https://www.mustmake.site/assets/images/favicon.png" width="22" height="22" alt="MUSTMAKE"/>
 - Developing AI-powered applications and exploring local AI systems
 - Interested in application security, ethical hacking and secure software development
 - Pursuing B.E. in Cyber Security through VTU
