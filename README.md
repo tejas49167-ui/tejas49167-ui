@@ -8,12 +8,11 @@
 - Pursuing B.E. in Cyber Security through VTU
 
 <p align="left">
-  <a href="https://tejasgowda.vercel.app"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/tejassgowda/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn"/></a>
+<a href="https://tejasgowda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>  <a href="https://linkedin.com/in/tejassgowda/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn"/></a>
   <a href="https://youtube.com/@Tejas.s.gowda.6"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="mailto:tejas49167@gmail.com"><img src="https://img.shields.io/badge/-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
----
+
 
 ## Technical Skills
 
