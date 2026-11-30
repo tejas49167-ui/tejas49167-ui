@@ -3,16 +3,16 @@
 
 **Cybersecurity Student | Software Developer | Product Builder**
 
--</a> Currently building [MUSTMAKE](https://mustmake.vercel.app) <a href="https://mustmake.vercel.app"><img src="https://www.mustmake.site/assets/images/favicon.png" width="22" height="22" alt="MUSTMAKE"/>
+-</a> Currently building [MUSTMAKE]<a href="https://mustmake.vercel.app"><img src="https://www.mustmake.site/assets/images/favicon.png" width="30" height="30" alt="MUSTMAKE"/>
 - Developing AI-powered applications and exploring local AI systems
 - Interested in application security, ethical hacking and secure software development
 - Pursuing B.E. in Cyber Security through VTU
 
 <p align="left">
-  <a href="https://tejasgowda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/tejassgowda/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://youtube.com/@Tejas.s.gowda.6"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="mailto:tejas49167@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://tejasgowda.vercel.app"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/tejassgowda/"><img src="https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://youtube.com/@Tejas.s.gowda.6"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="mailto:tejas49167@gmail.com"><img src="https://img.shields.io/badge/-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
