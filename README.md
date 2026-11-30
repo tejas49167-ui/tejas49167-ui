@@ -3,14 +3,17 @@
 
 **Cybersecurity Student | Software Developer | Product Builder**
 
-- Currently building [<img src="https://ci3.googleusercontent.com/mail-img-att/AGAZnRqcD5IOXOgoGWF_NGdaN1HIFkBrPKOU2itS7RM_P05L2E8NuAgr_cJI5F-VIWMyl8bmouvZI4hxOQEdUALJEFWVbfkQDStGg7csL_4j4fmMfc2bEzXY2VWBskqrrWFN2EcJCt_XsKBwnyXxkESNf-_vkA8-sLEX036zABylCpNbdW-pdDTSfTqs7VWutAt5TdRFTlBetuopt9E5i4eqJquftKfnVf2UqGLygIZuF6joTiVfFLa66Ve4cTseoAQwljAqzOBBNARb3ZQwLdM7423dfvmyiknmZL3keSwV_XAz_wgz5g55s4EzqQVk_2eASiHdnEIAwY8wy6w6t9dc5dSICIdcPA6KGqQOfmcS3uo1bZUq6Dn926AjylvN1Z1DKwWsFTQBRX42I0BPhwnL5_XvzHwV8p7MSDuvTqLAmSlcfSXd0hTJ0NTp2Q9JEGiuwbIw0Ek6eWUwyYLthVcAnts58JU66Pgxipq36z67jPqr6eiY_TXEvjxYEVKN6eLAXdScbdZtk_zh9yUTgsl3vL0ZyaGVFFAcSYEMuW6p0f2GjPJAJwtWeiA17ntICkyybGmLPKvIRmk82LtYStmdXKMPJUGGEjTjmfWsJ0q09WWI1rpByev-qIItlwH7vDBm78le3oQITPULRX3hajKKiBiX6DGdSDEyzY6S1sdwYQjs1fffNwbyX9P3NF2Yp5CH9NjBG5e8SII0qrt9oEK1vCISQzNbSuNE5OT2qHNWJ_VMDSBZ7x21xSA9xYSbxTT4BIln2YDLC2xZYeIxqvZp9RcM3GwvX3-wrEVJRVz_FZ8Jntbqfz7g2AfSU-LCEBk4FzBA8sr7A_BAJwjDz6ckVkOE4tip4N-B49IHP8tnw1-sdO1uMtq-Ufzb8eSv_g5oFLLiK4LZYMkAjFBiAo973UehDLDs4HbM4t1h9amhVUrgwO_gvXqFJPayFOl31XxAjYLsmQJTpwNT1_UpLVNSpmC6YiQEoBbAZpqG3ytT6zTaJJHFH8jHVGG5CBefrHTTUTYJBxs8Qp-RKUdF4PLATBHMj8QI-ZaOF1EaXT74TrNRDCqKg1bixGRaNrbVmASqr4EIGv4R2_ZGMlg2kHyx7p7aaju39ICXBAc1EFsFL1lfWzxdvMHq20m7PYe7GNk_=s0-l75-ft" width="100" alt="MUSTMAKE logo" />](https://mustmake.vercel.app)
+- <a href="https://mustmake.vercel.app"><img src="https://www.mustmake.site/assets/images/favicon.png" width="22" height="22" alt="MUSTMAKE"/></a> Currently building [MUSTMAKE](https://mustmake.vercel.app)
 - Developing AI-powered applications and exploring local AI systems
 - Interested in application security, ethical hacking and secure software development
 - Pursuing B.E. in Cyber Security through VTU
 
-[<img src="https://www.google.com/s2/favicons?domain=tejasgowda.vercel.app&sz=128" width="24" alt="Portfolio" />](https://tejasgowda.vercel.app) &nbsp; [<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="24" alt="LinkedIn" />](https://linkedin.com/in/tejassgowda/) &nbsp; [<img src="https://cdn.simpleicons.org/youtube/FF0000" width="24" alt="YouTube" />](https://youtube.com/@Tejas.s.gowda.6) &nbsp; [<img src="https://cdn.simpleicons.org/gmail/EA4335" width="24" alt="Email" />](mailto:tejas49167@gmail.com)
-
----
+<p align="left">
+  <a href="https://tejasgowda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/tejassgowda/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://youtube.com/@Tejas.s.gowda.6"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="mailto:tejas49167@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
